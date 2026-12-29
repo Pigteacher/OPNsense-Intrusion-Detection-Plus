@@ -1,5 +1,3 @@
-<img width="1898" height="767" alt="image" src="https://github.com/user-attachments/assets/e74ce31a-75a6-492a-982b-a779b13fd4ca" /># Intrusion Detection Plus
-
 `os-ids-custom-rules` 为 OPNsense 原生 IDS 增加单条 Suricata 规则编辑和 `.rules` 文件导入功能。
 
 安装后菜单为：
