@@ -1,0 +1,5 @@
+# 示例仅告警。规则匹配对示例路径的明文 HTTP 请求。
+alert http any any -> any any (msg:"LOCAL demo URI match"; flow:established,to_server; http.uri; content:"/ids-plus-demo"; sid:9002001; rev:1;)
+
+# 注释的规则不会在导入时启用。
+# alert http any any -> any any (msg:"LOCAL demo disabled rule"; flow:established,to_server; http.uri; content:"/ids-plus-disabled"; sid:9002002; rev:1;)

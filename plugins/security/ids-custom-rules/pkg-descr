@@ -1,0 +1,4 @@
+Add a Custom Rules page under Services / Intrusion Detection.
+Configure individual signatures or import a complete Suricata rules file.
+Validate them with the installed engine and deploy through the OPNsense
+rule installation pipeline.

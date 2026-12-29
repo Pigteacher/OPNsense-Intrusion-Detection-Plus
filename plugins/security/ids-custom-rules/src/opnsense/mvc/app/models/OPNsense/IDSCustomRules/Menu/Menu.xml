@@ -1,0 +1,7 @@
+<menu>
+    <Services>
+        <IDS>
+            <CustomRules order="30" VisibleName="Custom Rules" url="/ui/idscustomrules/"/>
+        </IDS>
+    </Services>
+</menu>

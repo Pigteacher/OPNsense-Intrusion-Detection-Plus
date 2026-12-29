@@ -1,0 +1,4 @@
+#!/bin/sh
+# Do not start IDS or enable IPS. Restore saved rules through the same validator.
+result=$(/usr/local/sbin/configctl idscustomrules restore 2>&1)
+printf '%s\n' "$result" | /usr/bin/logger -t ids-custom-rules

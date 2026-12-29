@@ -1,0 +1,15 @@
+<model>
+    <mount>//OPNsense/IDSCustomRules</mount>
+    <version>1.0.0</version>
+    <description>Suricata custom rules</description>
+    <items>
+        <general>
+            <enabled type="BooleanField">
+                <Default>0</Default>
+                <Required>Y</Required>
+            </enabled>
+            <content type="Base64Field"/>
+            <manual type="Base64Field"/>
+        </general>
+    </items>
+</model>

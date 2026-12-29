@@ -1,0 +1,1 @@
+{"enabled":"{{ OPNsense.IDSCustomRules.general.enabled|default('0') }}","content":"{{ OPNsense.IDSCustomRules.general.content|default('') }}","manual":"{{ OPNsense.IDSCustomRules.general.manual|default('') }}"}

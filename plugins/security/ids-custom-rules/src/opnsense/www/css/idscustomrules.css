@@ -1,0 +1,112 @@
+#ids-custom-rules {
+    padding: 16px;
+}
+
+#ids-custom-rules .ids-rules-toolbar,
+#manual-rule-modal .ids-keyword-tools {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+#ids-custom-rules #search-rules {
+    width: 260px;
+    max-width: 100%;
+}
+
+#ids-custom-rules #file-text {
+    display: block;
+    width: 100%;
+    max-width: none;
+}
+
+#manual-rule-modal .modal-body {
+    padding: 16px 20px;
+    max-height: calc(100vh - 180px);
+    overflow-y: auto;
+}
+
+#manual-rule-modal .ids-form-row {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 6px 16px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+#manual-rule-modal .ids-form-row > label {
+    margin: 0;
+}
+
+#manual-rule-modal .ids-form-row > .form-control,
+#manual-rule-modal #rule-options {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+}
+
+#manual-rule-modal .ids-form-row > input[type="checkbox"] {
+    justify-self: start;
+    margin: 0;
+}
+
+#manual-rule-modal .ids-match-row {
+    align-items: start;
+    margin-top: 12px;
+}
+
+#manual-rule-modal .ids-keyword-tools {
+    margin-bottom: 8px;
+}
+
+#manual-rule-modal .ids-keyword-tools select {
+    width: auto;
+    max-width: 100%;
+}
+
+#manual-rule-modal #rule-options {
+    font-family: monospace;
+    resize: vertical;
+}
+
+#manual-rule-modal #manual-preview {
+    margin-top: 8px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #manual-rule-modal .modal-dialog {
+        width: calc(100% - 20px);
+        height: calc(100% - 20px);
+        margin: 10px auto;
+    }
+
+    #manual-rule-modal .modal-content {
+        display: flex;
+        flex-direction: column;
+        max-height: 100%;
+    }
+
+    #manual-rule-modal .modal-header,
+    #manual-rule-modal .modal-footer {
+        flex: none;
+    }
+
+    #manual-rule-modal .modal-body {
+        padding: 12px 16px;
+        min-height: 0;
+        max-height: none;
+    }
+
+    #manual-rule-modal .ids-form-row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #manual-rule-modal .ids-enabled-row {
+        grid-template-columns: auto 1fr;
+    }
+}

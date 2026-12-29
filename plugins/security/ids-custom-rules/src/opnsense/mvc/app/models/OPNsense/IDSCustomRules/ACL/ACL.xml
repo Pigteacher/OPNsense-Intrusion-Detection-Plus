@@ -1,0 +1,9 @@
+<acl>
+    <page-services-ids-custom-rules>
+        <name>Services: Intrusion Detection: Custom Rules</name>
+        <patterns>
+            <pattern>ui/idscustomrules/*</pattern>
+            <pattern>api/idscustomrules/*</pattern>
+        </patterns>
+    </page-services-ids-custom-rules>
+</acl>
