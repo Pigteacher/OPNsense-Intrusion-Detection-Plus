@@ -1,4 +1,4 @@
-# Intrusion Detection Plus
+<img width="1898" height="767" alt="image" src="https://github.com/user-attachments/assets/e74ce31a-75a6-492a-982b-a779b13fd4ca" /># Intrusion Detection Plus
 
 `os-ids-custom-rules` 为 OPNsense 原生 IDS 增加单条 Suricata 规则编辑和 `.rules` 文件导入功能。
 
@@ -61,7 +61,9 @@ pkg query '%n %v' os-ids-custom-rules
 非管理员需要分配 `Services: Intrusion Detection: Custom Rules` 权限。
 
 1. 单条配置时，在「手动规则」点击「添加规则」，填写表单，然后点击「保存规则」。
+<img width="1898" height="767" alt="image" src="https://github.com/user-attachments/assets/eb76519e-89b5-48b6-a689-cfe4baf6f9b6" />
 2. 批量导入时，切换到「规则文件」，导入自己的 `.rules` 文件或 [HTTP 告警示例](examples/http-upload-demo.rules)，按需勾选「启用此规则文件」并保存。
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/21c7352a-ece7-494a-b45c-9c2053d7ac94" />
 3. 点击「校验已保存规则」，确认成功后点击「应用」。校验可检查已保存但暂未启用的文件，应用只部署启用的规则。
 4. 在原生 Rules 页面按 SID 查找，结合服务日志和测试流量确认生效。阻断需要选择 IPS 捕获模式并启用 `drop` 规则。
 
